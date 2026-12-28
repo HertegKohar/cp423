@@ -4,4 +4,4 @@ scikit-learn==1.7.2
 matplotlib
 numpy
 joblib
-threadpoolctl==3.5.0
+threadpoolctl==3.8.0
